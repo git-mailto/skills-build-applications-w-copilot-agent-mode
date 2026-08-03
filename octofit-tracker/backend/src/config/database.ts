@@ -1,15 +1,15 @@
 import mongoose from 'mongoose';
 
-const connectionString = process.env.MONGODB_URI || 'mongodb://localhost:27017/octofit_db';
+const connectionString = process.env.MONGODB_URI || 'mongodb://localhost:27017/octofit_tracker';
 const db = mongoose.connection;
 
 mongoose
   .connect(connectionString)
   .then(() => {
-    console.log('Connected to octofit_db');
+    console.log('Connected to octofit_tracker');
   })
   .catch((error) => {
-    console.error('Error connecting to octofit_db:', error);
+    console.error('Error connecting to octofit_tracker:', error);
     process.exit(1);
   });
 

@@ -1,15 +1,15 @@
 import mongoose from 'mongoose';
 
-const connectionString = process.env.MONGODB_URI || 'mongodb://localhost:27017/octofit_db';
+const connectionString = process.env.MONGODB_URI || 'mongodb://localhost:27017/octofit_tracker';
 
 /**
- * Seed the octofit_db database with test data
+ * Seed the octofit_tracker database with test data
  */
 async function seedDatabase() {
   try {
     await mongoose.connect(connectionString);
 
-    console.log('Connected to octofit_db');
+    console.log('Connected to octofit_tracker');
 
     // TODO: Add seed data for users, teams, activities, leaderboard, and workouts
 
