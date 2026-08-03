@@ -66,6 +66,15 @@ body {
   box-sizing: border-box;
 }
 
+body {
+  background: #f4f8f6;
+}
+
+#root {
+  display: block;
+  width: auto;
+}
+
 h1,
 h2 {
   font-family: var(--heading);
